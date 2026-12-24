@@ -1,5 +1,7 @@
 # Aurelia Vale — The Seven Starshards
 
+
+
 An original, complete open-world game that runs offline in a desktop browser.
 One connected valley — **3800 × 2800** world units — with eight landmarks
 joined by a pilgrim road. A boy has forgotten his mother's name — yesterday
@@ -90,3 +92,4 @@ screenshots/             4 JPEG screenshots (first is the cover)
 ## License
 
 MIT — see `LICENSE`. All names, art, music and code are original to this entry.
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000) [![rank](https://make.fun/badge/best-open-world-game-20261224-0000/meng1278/aurelia-vale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard) [![reward](https://make.fun/badge/best-open-world-game-20261224-0000/meng1278/aurelia-vale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
