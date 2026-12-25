@@ -6,12 +6,18 @@
 // /output/dossier.json, the summary the judge reads, with the vendored
 // make.fun library (vendor/makefun-game.ts, copied from the kit unchanged).
 //
-// The game itself: one connected open-world valley (3800x2800) with eight
-// landmarks joined by a pilgrim road, a character who crosses it on foot,
-// by swimming, or riding Ember the horse, a main task (gather seven
-// Starshards and wake the Sunspire), side tasks (moonpetals, road
-// braziers), NPC dialogue, shadow-wisp combat, day/night and weather,
-// a minimap and full map with route, procedural art and WebAudio music.
+// The game itself: AURELIA VALE — 9 landmarks, 7 Starshards, 1 forgotten
+// name. One connected open-world valley (3800x2800), 9 named landmarks on
+// one pilgrim road, 10 biomes (meadow, whisperwood, deepwood, lake, river,
+// snowfields, ember dunes, rim mountains, sea), 6 named villagers whose
+// dialogue changes as memories return and again after the ending, a main
+// pilgrimage (7 Starshards -> Sunspire altar -> dawn ending), side tasks
+// (12 moonpetals, 5 road braziers, coins, apples), traversal on foot, by
+// swimming and riding Ember the horse over footbridges, sword combat vs
+// shadow wisps that hunt at dusk, deer/rabbits/birds, 5-minute day/night
+// cycle with rain, cloud shadows and fireflies, compass + minimap + full
+// parchment map with quest route, hearts/stamina HUD, versioned autosave,
+// procedural art and WebAudio music. No assets, no libraries, offline.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:

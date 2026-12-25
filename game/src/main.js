@@ -826,7 +826,7 @@ function stageShot(name) {
     });
   };
   if (name === 'cover') {
-    state.dayT = 0.69; state.time = 31.27;
+    state.dayT = 0.72; state.time = 31.27;
     p.x = 1752; p.y = 1346; p.face = 1; p.angle = -0.42;
     p.mounted = true; p.moving = true; p.hp = 5; p.swingT = 0.13; p.stamina = 0.82;
     state.horse.x = p.x; state.horse.y = p.y + 4; state.horse.face = 1;
@@ -853,7 +853,7 @@ function stageShot(name) {
     state.birds.forEach((b, i) => { b.x = 420 + i * 130; b.y = 1760 + (i % 3) * 36; });
     state.animals[9].x = 966; state.animals[9].y = 2148; state.animals[9].face = -1;
   } else if (name === 'combat') {
-    state.dayT = 0.685; state.time = 44.6;
+    state.dayT = 0.73; state.time = 44.6;
     p.x = 2986; p.y = 2106; p.face = 1; p.angle = -0.15;
     p.mounted = false; p.moving = true; p.hp = 4;
     p.swingT = 0.13; p.invulnT = 0.4; p.stamina = 0.64;

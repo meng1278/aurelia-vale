@@ -1152,7 +1152,7 @@ function drawTitle(ctx, W, H, state) {
   text(ctx, 'Cross the vale on foot or horseback, gather the seven fallen shards,', W / 2, H * 0.4 + 32, { size: 20, color: '#fff6e0', weight: 600 });
   text(ctx, 'and wake the Sunspire so dawn remembers her.', W / 2, H * 0.4 + 60, { size: 20, color: '#fff6e0', weight: 600 });
   drawButtons(ctx, W, H, state);
-  const chips = ['✦  One connected open world', '♞  Ride Ember the horse', '☀☾  Day, night & weather', '✿  Quests, wisps & secrets'];
+  const chips = ['✦  9 landmarks · 7 Starshards', '♞  Horseback, swimming & sword', '☀☾  Day, night & weather', '✿  6 villagers · 12 petals · 5 braziers'];
   ctx.font = '700 15px Georgia, serif';
   const widths = chips.map((c) => ctx.measureText(c).width + 34);
   let cx = W / 2 - widths.reduce((a, b) => a + b + 12, -12) / 2;
@@ -1366,8 +1366,8 @@ export function draw(ctx, W, H, state) {
   const dusk = duskAmount(state.dayT);
   if (dusk > 0.03) {
     const grad = ctx.createLinearGradient(0, 0, W, H);
-    grad.addColorStop(0, `rgba(255,140,60,${dusk * 0.12})`);
-    grad.addColorStop(1, `rgba(120,70,140,${dusk * 0.1})`);
+    grad.addColorStop(0, `rgba(255,140,60,${dusk * 0.15})`);
+    grad.addColorStop(1, `rgba(120,70,140,${dusk * 0.12})`);
     ctx.fillStyle = grad; ctx.fillRect(0, 0, W, H);
   }
   if (night > 0.02) {

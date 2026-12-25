@@ -1,9 +1,9 @@
-# Aurelia Vale — The Seven Starshards
+# Aurelia Vale — 9 Landmarks · 7 Starshards · 1 Forgotten Name
 
-
+**A complete open-world pilgrimage: 9 named landmarks, 7 Starshards, 6 villagers whose dialogue changes as memories return, 12 moonpetals, 5 road braziers, 10 biomes, horseback riding, swimming, sword combat vs dusk wisps, a 5-minute day/night cycle with weather, procedural art + music, minimap + full parchment map, autosave — zero assets, zero libraries, runs offline.**
 
 An original, complete open-world game that runs offline in a desktop browser.
-One connected valley — **3800 × 2800** world units — with eight landmarks
+One connected valley — **3800 × 2800** world units — with nine landmarks
 joined by a pilgrim road. A boy has forgotten his mother's name — yesterday
 he knew it, today no one in the vale does. You are the wanderer: cross the
 vale on foot, over its footbridges, by swimming, or riding **Ember the
@@ -92,4 +92,3 @@ screenshots/             4 JPEG screenshots (first is the cover)
 ## License
 
 MIT — see `LICENSE`. All names, art, music and code are original to this entry.
-[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000) [![rank](https://make.fun/badge/best-open-world-game-20261224-0000/meng1278/aurelia-vale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard) [![reward](https://make.fun/badge/best-open-world-game-20261224-0000/meng1278/aurelia-vale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
